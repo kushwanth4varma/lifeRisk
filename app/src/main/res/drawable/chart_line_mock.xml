@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="100dp"
+    android:viewportWidth="200"
+    android:viewportHeight="100">
+    <path
+        android:pathData="M10,80 L50,75 L90,65 L130,70 L170,60"
+        android:strokeColor="@color/medical_green"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+    
+    <!-- Dots as paths -->
+    <path
+        android:fillColor="@color/medical_green"
+        android:pathData="M10,80m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="@color/medical_green"
+        android:pathData="M50,75m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="@color/medical_green"
+        android:pathData="M90,65m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="@color/medical_green"
+        android:pathData="M130,70m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="@color/medical_green"
+        android:pathData="M170,60m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+</vector>
